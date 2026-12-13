@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Features — VibeCut</title>
+  <meta name="description" content="Everything inside VibeCut: multi-track timeline, 23 effects, 33 transitions, 24 filters, keyframes, chroma key, audio tools and 4K export." />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span><span>VibeCut</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <a class="btn btn-secondary btn-sm nav-hide-sm" href="app/index.html">Web app</a>
+      <a class="btn btn-primary btn-sm" href="download.html">Download</a>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- Page header -->
+  <header class="page-hero">
+    <div class="container">
+      <h1>Features</h1>
+      <p>Everything below ships in version 1.0.0. The desktop and web builds are the same editor, and projects move between them as .vibecut files.</p>
+    </div>
+  </header>
+
+  <!-- Feature rows -->
+  <section class="section" style="padding-top:36px">
+    <div class="container">
+
+      <div class="feat-row">
+        <div class="text">
+          <h3>Timeline</h3>
+          <p>Clips sit on separate tracks for video, images, audio, text and stickers. New text and sticker layers always land on the topmost visible track, never underneath a full-screen layer. Every edit updates the canvas immediately.</p>
+          <ul class="checks">
+            <li>Drag, trim, split and reorder clips</li>
+            <li>Zoom, markers and multi-select</li>
+            <li>Undo and redo</li>
+            <li>Live thumbnails and audio waveforms</li>
+          </ul>
+        </div>
+        <div class="media"><img src="assets/shots/editor.png" alt="VibeCut timeline with multiple tracks" /></div>
+      </div>
+
+      <div class="feat-row flip">
+        <div class="text">
+          <h3>Effects and transitions</h3>
+          <p>Hover any effect or transition in the panel to preview it on your clip. Previews are rendered by the same code that exports, so there are no surprises in the final file.</p>
+          <ul class="checks">
+            <li>23 effects, 33 transitions</li>
+            <li>Animated previews in the panel</li>
+            <li>Adjustment layers stay on top</li>
+            <li>Per-clip or across-the-whole-cut placement</li>
+          </ul>
+        </div>
+        <div class="media"><img src="assets/shots/effects.png" alt="Effects panel with live previews" /></div>
+      </div>
+
+      <div class="feat-row">
+        <div class="text">
+          <h3>Text and captions</h3>
+          <p>Add titles and captions as text clips on their own track. Import a font once and it is stored inside the project file, so the project looks the same on any machine.</p>
+          <ul class="checks">
+            <li>12 text presets</li>
+            <li>Custom fonts saved with the project</li>
+            <li>Emoji and shape stickers</li>
+            <li>Word-by-word caption styling</li>
+          </ul>
+        </div>
+        <div class="media"><img src="assets/shots/text.png" alt="Text panel and inspector" /></div>
+      </div>
+
+      <div class="feat-row flip">
+        <div class="text">
+          <h3>Transitions</h3>
+          <p>From plain fades to shape-matched strobes. Each transition is shown as an animated thumbnail so you can judge the motion before applying it.</p>
+          <ul class="checks">
+            <li>Wipe, slide, zoom, scale and rotate</li>
+            <li>Adjustable duration</li>
+            <li>Previewed on your own footage</li>
+          </ul>
+        </div>
+        <div class="media"><img src="assets/shots/transitions.png" alt="Transitions panel" /></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Full list as a table -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <h2>Full feature list</h2>
+      </div>
+      <table class="spec-table">
+        <tr><th>Feature</th><th>What it does</th></tr>
+        <tr><td>Multi-track timeline</td><td>Video, image, audio, text, sticker and adjustment tracks with drag, trim, split, zoom and markers.</td></tr>
+        <tr><td>Effects (23)</td><td>Blur, pixelate, glitch, datamosh, strobe and more — rendered live on the canvas.</td></tr>
+        <tr><td>Transitions (33)</td><td>Wipes, slides, zooms and shape-matched cuts, each previewed as an animated thumbnail.</td></tr>
+        <tr><td>Filters (24)</td><td>Black &amp; white, teal split, warm amber, negative flash and targeted recolors.</td></tr>
+        <tr><td>Keyframes</td><td>Animate position, scale, rotation, opacity, crop and corner radius over time.</td></tr>
+        <tr><td>Chroma key &amp; masks</td><td>Green-screen removal with tolerance and spill controls; 11 shape masks.</td></tr>
+        <tr><td>Audio tools</td><td>Record webcam, screen or voiceover; music beds, sound effects, beat detection, silence removal.</td></tr>
+        <tr><td>Speed control</td><td>Playback from 0.25× to 4× with easing.</td></tr>
+        <tr><td>Export</td><td>MP4 (H.264), WebM, GIF, PNG/JPG stills, WAV and SRT captions, up to 4K. No watermark.</td></tr>
+        <tr><td>Project files</td><td>Ctrl+S saves a .vibecut file with media and custom fonts bundled in. Autosave runs every four seconds.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2>Try every feature</h2>
+          <p>Free to download, free in the browser, and the projects are interchangeable between the two.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-lg" href="download.html">Download for Windows</a>
+          <a class="btn btn-secondary btn-lg" href="app/index.html">Open the web app</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>VibeCut</h4>
+        <p>Multi-track video editor with effects, filters, text, transitions and audio tools. Runs in Chrome and Edge, or as a Windows app.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Download</h4>
+        <ul>
+          <li><a href="download.html">Download page</a></li>
+          <li><a href="downloads/VibeCut-Setup-1.0.0.exe" download>Installer · 78 MB</a></li>
+          <li><a href="downloads/VibeCut-Portable-1.0.0.exe" download>Portable · 71 MB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Web app</h4>
+        <ul>
+          <li><a href="app/index.html">Open in browser</a></li>
+          <li><a href="app/index.html">No install needed</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> VibeCut. All rights reserved.</span>
+      <span>Version 1.0.0</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

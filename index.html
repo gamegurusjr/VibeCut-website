@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeCut — A free video editor for Windows and the web</title>
+  <meta name="description" content="VibeCut is a free multi-track video editor with 23 effects, 33 transitions, keyframes, captions and 4K export. Download for Windows or run it in your browser." />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span><span>VibeCut</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <a class="btn btn-secondary btn-sm nav-hide-sm" href="app/index.html">Web app</a>
+      <a class="btn btn-primary btn-sm" href="download.html">Download</a>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <h1>A free video editor for Windows and the web</h1>
+      <p class="lead">VibeCut is a multi-track timeline editor with effects, transitions, keyframes, captions and export up to 4K. Download the installer or portable build, or open it in Chrome — projects are the same .vibecut files everywhere.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="download.html">Download for Windows</a>
+        <a class="btn btn-secondary btn-lg" href="app/index.html">Open the web app</a>
+      </div>
+      <p class="hero-meta">Free · No watermark on exports · Works offline · Windows 10/11</p>
+
+      <div class="hero-shot">
+        <div class="shot-frame">
+          <img src="assets/shots/editor.png" alt="VibeCut editor with the demo project loaded" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Specs -->
+  <div class="specs">
+    <div class="container specs-inner">
+      <div class="spec"><b>23</b><span>Effects</span></div>
+      <div class="spec"><b>33</b><span>Transitions</span></div>
+      <div class="spec"><b>24</b><span>Filters</span></div>
+      <div class="spec"><b>18</b><span>Animations</span></div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section class="section">
+    <div class="container feat-split">
+      <div class="side">
+        <h2>What's included</h2>
+        <p>Every feature below is in both the downloadable app and the web version. Nothing is locked behind a tier.</p>
+      </div>
+      <div class="feat-list">
+        <div class="feat-item"><h3>Timeline</h3><p>Video, image, audio, text and sticker tracks. Drag, trim, split and reorder; zoom, markers and undo/redo included.</p></div>
+        <div class="feat-item"><h3>Effects &amp; transitions</h3><p>23 effects and 33 transitions. Hover any item in the panel to preview it on your clip before you apply it.</p></div>
+        <div class="feat-item"><h3>Filters</h3><p>24 looks — black &amp; white, teal split, warm amber, negative — generated as thumbnails from your own footage.</p></div>
+        <div class="feat-item"><h3>Text &amp; captions</h3><p>12 text presets, custom fonts imported once and stored in the project file, plus word-by-word caption styling.</p></div>
+        <div class="feat-item"><h3>Audio</h3><p>Record webcam, screen or voiceover; generate music beds and sound effects; detect beats and remove silence.</p></div>
+        <div class="feat-item"><h3>Keyframes &amp; speed</h3><p>Animate position, scale, rotation, opacity and crop over time. Playback speed from 0.25× to 4×.</p></div>
+        <div class="feat-item"><h3>Chroma key &amp; masks</h3><p>Green-screen removal with tolerance and spill controls, plus 11 shape masks for compositing.</p></div>
+        <div class="feat-item"><h3>Export</h3><p>MP4 (H.264), WebM, GIF, PNG/JPG stills, WAV audio and SRT captions, up to 4K. No watermark.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <h2>The editor</h2>
+        <p>The same interface in the desktop app and the browser. Screenshots below are captured from the app itself.</p>
+      </div>
+      <div class="showcase-tabs">
+        <button class="on" data-img="assets/shots/editor.png" data-cap="&lt;b&gt;Editor&lt;/b&gt; — Five tracks: adjustment and effect layers on top, titles in the middle, the main cut and music below.">Editor</button>
+        <button data-img="assets/shots/effects.png" data-cap="&lt;b&gt;Effects&lt;/b&gt; — The Effects panel. Each card is a live preview rendered from the clip underneath.">Effects</button>
+        <button data-img="assets/shots/text.png" data-cap="&lt;b&gt;Text&lt;/b&gt; — Text presets and styles. Imported fonts are stored inside the project file.">Text</button>
+        <button data-img="assets/shots/transitions.png" data-cap="&lt;b&gt;Transitions&lt;/b&gt; — 33 transitions, each shown as an animated thumbnail.">Transitions</button>
+      </div>
+      <div class="shot-frame">
+        <img id="showcaseImg" src="assets/shots/editor.png" alt="VibeCut editor screenshot" />
+      </div>
+      <p class="showcase-cap" id="showcaseCap"><b>Editor</b> — Five tracks: adjustment and effect layers on top, titles in the middle, the main cut and music below.</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <h2>How it works</h2>
+      </div>
+      <div class="steps-list">
+        <div class="step-row"><div class="num">01</div><div><h3>Import and arrange</h3><p>Add video, images and audio. Trim and sequence clips on the timeline, then save with Ctrl+S — your media and fonts are bundled into one .vibecut file.</p></div></div>
+        <div class="step-row"><div class="num">02</div><div><h3>Apply and preview</h3><p>Add effects, filters, text and keyframes. Every change renders on the canvas immediately, so what you see is what exports.</p></div></div>
+        <div class="step-row"><div class="num">03</div><div><h3>Export</h3><p>Export MP4, GIF, stills, WAV audio or SRT captions. Files are written on your machine — nothing is uploaded.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2>Download VibeCut</h2>
+          <p>Free for Windows 10 and 11. The web version runs in Chrome or Edge on macOS and Linux too.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-lg" href="download.html">Download for Windows</a>
+          <a class="btn btn-secondary btn-lg" href="app/index.html">Open the web app</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>VibeCut</h4>
+        <p>Multi-track video editor with effects, filters, text, transitions and audio tools. Runs in Chrome and Edge, or as a Windows app.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Download</h4>
+        <ul>
+          <li><a href="download.html">Download page</a></li>
+          <li><a href="downloads/VibeCut-Setup-1.0.0.exe" download>Installer · 78 MB</a></li>
+          <li><a href="downloads/VibeCut-Portable-1.0.0.exe" download>Portable · 71 MB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Web app</h4>
+        <ul>
+          <li><a href="app/index.html">Open in browser</a></li>
+          <li><a href="app/index.html">No install needed</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> VibeCut. All rights reserved.</span>
+      <span>Version 1.0.0</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
