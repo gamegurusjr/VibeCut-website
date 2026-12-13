@@ -8,12 +8,10 @@ A static multi-page website for VibeCut — plus the web app itself. Everything 
 |------|-----------|
 | `index.html` | Home — hero, animated stats, feature cards, screenshot showcase with tabs, 3-step guide, CTA |
 | `features.html` | Feature deep-dive with alternating screenshot rows + full feature grid |
-| `download.html` | Download page — installer, portable exe, web app, install steps, requirements |
 | `faq.html` | FAQ accordion |
 | `style.css` | Shared design system (light, flat, one accent color, system-spaced type scale) |
 | `script.js` | Mobile nav, scroll reveals, animated counters, showcase tabs, FAQ |
 | `assets/shots/` | Real screenshots of the editor (1600×900) |
-| `downloads/` | `VibeCut-Setup-1.0.0.exe` (78 MB) and `VibeCut-Portable-1.0.0.exe` (71 MB) |
 | `app/` | The full VibeCut web editor — the site's "Try it in your browser" button points here |
 | `.nojekyll` | Disables Jekyll processing on GitHub Pages |
 
